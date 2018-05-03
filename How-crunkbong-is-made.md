@@ -8,6 +8,7 @@ mkdir /wherever/crunkbong
 crunkbong uses amd64 as its base for two reasons:
 1. Meltdown patches will likely never be available for i386.  This message is straight from the KPTI patch developers.
 2. Most PCs nowadays, including many netbooks, are capable of running a 64-bit environment.
+
 devuan-base is used instead of a full-on desktop environment.  A typical minimal debootstrap will occupy something like 200mb, give or take.
 ## chroot
 I run the following commands to enter the chroot environment.  From here, we can start building on the OS.
