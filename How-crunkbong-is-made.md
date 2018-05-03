@@ -26,12 +26,19 @@ I run chroot sessions with sh instead of bash.  I prefer this sh is more minimal
 
 ## apt-get install
 One of the first things you want is packages, so begin installing them
+
 *linux-image-amd64
+
 *tshark and wireshark
+
 *aircrack-ng and reaver
+
 *wpa_supplicant
+
 *nano
+
 *tmux or dvtm
+
 You should also determine whether or not your system will run X, or will be a minimal console session only.
 
 ## firmware-dl
@@ -39,9 +46,12 @@ This crunkbong script will pull proprietary firmware drivers into a folder in /h
 
 ## refractasnapshot
 I run refractasnapshot to make a bootable, live ISO.  I modify the configuration for highest compression, which produces a smaller iso.
+
 `rm -rf /tmp/*`
+
 `refractasnapshot`
 
 ## dd
 Finally, I use dd to create a live usb drive:
+
 `dd if=/wherever/crunkbong/home/snapshots/[newestsnapshot].iso of=/dev/nameofyourdevice`
