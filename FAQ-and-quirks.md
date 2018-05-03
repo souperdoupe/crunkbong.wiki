@@ -2,6 +2,8 @@
 Anyone who needs a minimal, nonpersistent session geared towards security and sensible privacy.  Specific cases include network diagnostics, personal penetration testing, file recovery, and general usage.
 
 ## Why is everything performed with scripts?
+crunkbong scripts play nicely with other applications.
+
 Whereas lots of graphical utilities and sessions perform the same function, they will not work in a console session, and many of them will actually impair cli utilities. crunkbong is designed to be used in a graphical OR console session, so I designed an environment that works for console and graphical utilities alike.  The "bright" and "wefe" scripts are two examples: because they work in the console, they also work in the gui (through a terminal), and are not invasive towards other utilities that perform the same purpose.  So, if a user installs crunkbong, and wants to use KDE, for example, the KDE session utilities will not be impaired by crunkbong scripts.
 
 ## Why does crunkbong boot without any windows?
