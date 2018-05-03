@@ -16,7 +16,7 @@ Use a terminal; press ctrl+D in openbox to run dmenu_run; or press alt+P in dwm 
 In openbox, right-click on the taskbar or desktop.  In dwm, there is none, and you should use dmenu_run as described above.
 
 ## Why does the panel have no dynamic menu?
-Short story: as it turns out, menus have unreasonable dependencies.  This includes: dbus, alien file managers, session-only requirements (eg, KDE dependencies), and so forth.  For this project's goals, it isn't worth it.  If you know of any sensible alternatives, feel free to leave a request!
+As it turns out, menus have unreasonable dependencies.  This includes: dbus, alien file managers, session-only requirements (eg, KDE dependencies), and so forth.  An alternative I investigated was a MiYO perl utility that generated a menu; perl, however, added some 35mb to the base.  For this project's goals, more storage space for little gain just isn't worth it.  If you know of any sensible alternatives, feel free to leave a request!
 
 Crunkbong is made to be used in a live session.  If you desire a menu, feel free to install one within a live session, or modify the iso.
 
