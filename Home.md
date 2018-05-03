@@ -17,19 +17,32 @@ Crunkbong is a means to accomplishing several specific ends with no commitment: 
 # The do's and not-do's of crunkbong
 
 *Features*:
- **Network analysis  (wireshark/tshark, tcpdump, iftop)**.  We all know that one person who asks for your help with their atrocious internet.  If their network is malware-ridden enough, you probably don't want a persistent live session; but you might want some detailed network monitors.
+
+**Network analysis  (wireshark/tshark, tcpdump, iftop)**.  We all know that one person who asks for your help with their atrocious internet.  If their network is malware-ridden enough, you probably don't want a persistent live session; but you might want some detailed network monitors.
+
 **Penetration testing (aircrack-ng, reaver)**.  Personal networks only.  Can be useful for testing how secure your network is, and for executing proof-of-concepts for recent network vulnerabilities.
+
 **File recovery (testdisk, ntfs-3g).**  If you've never recovered data from a failing hard drive, it's like getting the last will and testimony from a dying man with Alzheimer's.  Hopefully these tools will make it easier for your device's final moments.
+
 **Other useful things (openvpn, ssh, tmux, custom shell scripts)**.  It is built on devuan because I agree with their openness to other inits.  Crunkbong uses sysv, and may use sinit/daemontools in future releases. 
 
-*Non-features:*
-**Small-scale project.**  While this project was inspired by older versions of programs like kali/parrotsec, grml, tails, and testdisk, it is by no means produced at the same scale.  My concern with those distros is their reliance on systemd utilities.  It's my personal belief that systemd encourages a more restrictive environment.  In future releases, the stability of those operating systems will come at the cost of their own reliance on systemd utilities.  This seems like an awful long-term idea.  Therefore, crunkbong will commit to the most modular, open approach possible.
-** Spartan interface.**  This operating system is unpolished.  Even connecting to a network is not automated and performed through a script (although one could easily install something like ceni or wicd).  If that's not your thing, that's ok.  Projects like MiYO, vuu-do, and refracta are all based on Devuan and boast a more conventional user experience.  This project is focused on the goal of "getting information from one point to another without any unnecessary overhead, and then leaving."  If that sounds preferable, this will probably be the best thumbdrive OS for you.
-** Tor.**  There are lots of well-documented reasons why tor is *not* the ideal way to browse anonymously. If you're not aware of these issues, I strongly encourage you to research them.  With respect to this project's aim, the effort-to-benefit just isn't there right now.  (You're welcome to download it in a session or splice it into your own version of this, however.)
-** Persistent sessions/files.**  Right now, I find the idea undesirable.  I'll consider it if I can find a way that's minimal and secure.
 
-#See also...
+*Non-features:*
+
+**Small-scale project.**  While this project was inspired by older versions of programs like kali/parrotsec, grml, tails, and testdisk, it is by no means produced at the same scale.  My concern with those distros is their reliance on systemd utilities.  It's my personal belief that systemd encourages a more restrictive environment.  In future releases, the stability of those operating systems will come at the cost of their own reliance on systemd utilities.  This seems like an awful long-term idea.  Therefore, crunkbong will commit to the most modular, open approach possible.
+
+**Spartan interface.**  This operating system is unpolished.  Even connecting to a network is not automated and performed through a script (although one could easily install something like ceni or wicd).  If that's not your thing, that's ok.  Projects like MiYO, vuu-do, and refracta are all based on Devuan and boast a more conventional user experience.  This project is focused on the goal of "getting information from one point to another without any unnecessary overhead, and then leaving."  If that sounds preferable, this will probably be the best thumbdrive OS for you.
+
+**Tor.**  There are lots of well-documented reasons why tor is *not* the ideal way to browse anonymously. If you're not aware of these issues, I strongly encourage you to research them.  With respect to this project's aim, the effort-to-benefit just isn't there right now.  (You're welcome to download it in a session or splice it into your own version of this, however.)
+
+**Persistent sessions/files.**  Right now, I find the idea undesirable.  I'll consider it if I can find a way that's minimal and secure.
+
+# See also...
+
 Suckless.org's philosophy/manifest: https://suckless.org/philosophy/
+
 Devuan's official position on inits: https://www.devuan.org/os/init-freedom/
+
 The Rise of "Worse is Better" (essay): https://www.jwz.org/doc/worse-is-better.html
+
 Friends of crunkbong (other devuan derivatives): https://devuan.org/os/partners/devuan-distros
