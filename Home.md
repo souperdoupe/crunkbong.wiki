@@ -26,16 +26,7 @@ Crunkbong is a means to accomplishing several specific ends with no commitment: 
 
 **Other useful things (openvpn, ssh, tmux, custom shell scripts)**.  It is built on devuan because I agree with their openness to other inits.  Crunkbong uses sysv, and may use sinit/daemontools in future releases. 
 
-
-*Non-features:*
-
-**Small-scale project.**  While this project was inspired by older versions of programs like kali/parrotsec, grml, tails, and testdisk, it is by no means produced at the same scale.  My concern with those distros is their reliance on systemd utilities.  It's my personal belief that systemd encourages a more restrictive environment.  In future releases, the stability of those operating systems will come at the cost of their own reliance on systemd utilities.  This seems like an awful long-term idea.  Therefore, crunkbong will commit to the most modular, open approach possible.
-
-**Spartan interface.**  This operating system is unpolished.  Even connecting to a network is not automated and performed through a script (although one could easily install something like ceni or wicd).  If that's not your thing, that's ok.  Projects like MiYO, vuu-do, and refracta are all based on Devuan and boast a more conventional user experience.  This project is focused on the goal of "getting information from one point to another without any unnecessary overhead, and then leaving."  If that sounds preferable, this will probably be the best thumbdrive OS for you.
-
-**Tor.**  There are lots of well-documented reasons why tor is *not* the ideal way to browse anonymously. If you're not aware of these issues, I strongly encourage you to research them.  With respect to this project's aim, the effort-to-benefit just isn't there right now.  (You're welcome to download it in a session or splice it into your own version of this, however.)
-
-**Persistent sessions/files.**  Right now, I find the idea undesirable.  I'll consider it if I can find a way that's minimal and secure.
+For questions and a list of non-features, please see the "FAQ and quirks" page: https://github.com/souperdoupe/crunkbong/wiki/FAQ-and-quirks
 
 # See also...
 
