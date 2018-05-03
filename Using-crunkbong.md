@@ -1,5 +1,3 @@
-# U S I N G   C R U N K B O N G
-
 This guide is intended for novice/semi-veteran Linux users.  Advanced veterans can skim the headings and probably understand 90% of what's going on; anything else will probably be clarified or evident in the github repository as well.
 
 # Getting started
