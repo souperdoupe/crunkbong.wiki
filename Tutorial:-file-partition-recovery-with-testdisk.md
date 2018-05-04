@@ -1,4 +1,5 @@
-The following is shamelessly copied-and-pasted from the testdisk website.  It has been editorially modified for clarity in a simple readme.: 
+The following is shamelessly copied-and-pasted from the testdisk website.  It has been editorially modified for clarity in a simple readme: https://www.cgsecurity.org/wiki/TestDisk_Step_By_Step
+ 
 All copyrights, etc. are the product of TestDisk.  The tutorial itself also belongs to Testdisk developers and CGSecurity.
 
 # TestDisk Step By Step - CGSecurity
