@@ -6,9 +6,9 @@ Many Linux projects feature beautiful desktop backgrounds, polished user interfa
 
 Crunkbong is not one of them.
 
-Crunkbong is a switchblade for Linux.  I feel like a switchblade is a great example of the KISS philosophy: it does one thing really well.  You won't always need to use one.  However, when the right time comes, you'll be glad you had it.  Also, it's fairly small, and meant to be kept on hand for whenever a need arises.
+Crunkbong is a switchblade, a notable example of the KISS philosophy: it does one thing really well.  You won't always need to use one.  However, when the right time comes, you'll be glad you had it.  Also, it's fairly small, and meant to be kept on hand for whenever a need arises.
 
-I wanted to construct a user experience based on the same framework, one that is small (~300mb), can fit in your pocket (on a USB drive), and used for a specific purpose: to get information from point-A to point-B, whether locally or across a network.
+The crunkbong experience based on the same framework: it is small (~300mb), can fit in your pocket (on a USB drive), and is used for a specific purpose: to get information from point-A to point-B, whether locally or across a network.
 
 While you can absolutely install and customize it to your preference, or even use it as a resource to debootstrap your own Debian-based build, it really isn't suitable for everyday needs -- for most people.  By default, crunkbong boots to a console.  If one wishes to use a graphical session, the user can specify (in ~/.xinitrc) whether to run openbox-session (default) or dwm, and run "startx".  
 
