@@ -23,8 +23,11 @@ A nice thing about full install is that updates ...etc work as intended and you 
 This is what part of my `/menu.lst` looks like (note that I created a `/debian-usb` flag file for grub to find)
 
 `title Debian Jessie Frugal RO`
+
 `find --set-root /debian-usb`
+
 `kernel /vmlinuz boot=live config rw rw-basemount nofastboot persistence persistence-read-only persistence-label=persistence quickreboot noprompt showmounts live-media-path=/live/ config`
+
 `initrd /initrd.img`
 
 Full installed Linux
