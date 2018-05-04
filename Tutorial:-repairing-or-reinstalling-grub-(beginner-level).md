@@ -9,11 +9,15 @@ The procedure can be summarized as follows:
 3) Install grub and restart
 
 ## Enter the live install
-Create a live USB drive using whatever method you have.  The crunkbong way uses dd:
+Create a live USB drive using whatever method you have.  The "crunkbong way" uses dd:
 
 `dd if=/path/to/crunkbong.iso of=/dev/sdx`
 
 Where sdx is your USB device (example: `sdb`).  You can find it with `fdisk -l`.
+
+### Notes for beginners
+
+When you reboot, you should be able to enter your live USB.  Many computers are assigned a button (like F9-12) that will generate a menu of bootable media.  You may have to configure BIOS to boot from removable/flash storage.  Please perform this research on your own.
 
 ## Open a chroot session
 
