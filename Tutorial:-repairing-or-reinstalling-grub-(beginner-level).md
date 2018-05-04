@@ -39,7 +39,7 @@ And enter the chroot:
 `chroot /mnt /bin/sh`
 Where `/bin/sh` is your preferred shell.
 
-## Update grub
+## Repair GRUB
 In your new chroot session, run the following command:
 
 `grub-install /dev/sdy`
