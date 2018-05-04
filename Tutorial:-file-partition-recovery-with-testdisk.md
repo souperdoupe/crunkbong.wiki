@@ -96,7 +96,7 @@ Only one logical partition (label Partition 2) is available in the extended part
 
     Confirm at Quick Search to proceed.
 
-Quick Search for partitions
+### Quick Search for partitions
 TestDisk displays the first results in real time. 	
 quick search
 	(click on thumb to display the image).
@@ -116,7 +116,7 @@ menu search!
     When all partitions are available and data correctly listed, you should go to the menu Write to save the partition structure. The menu Extd Part gives you the opportunity to decide if the extended partition will use all available disk space or only the required (minimal) space.
     Since a partition, the first one, is still missing, highlight the menu Deeper Search (if not done automatically already) and press Enter to proceed.
 
-A partition is still missing: Deeper Search
+### A partition is still missing: Deeper Search
 
 Deeper Search will also search for FAT32 backup boot sector, NTFS backup boot superblock, ext2/ext3 backup superblock to detect more partitions,
 it will scan each cylinder 	
@@ -139,7 +139,7 @@ damaged file system
     Highlight the second partition Partition 2 below
     Press p to list its files.
 
-list files
+### list files
 
 It works, your files are listed, you have found the correct partition!
 
