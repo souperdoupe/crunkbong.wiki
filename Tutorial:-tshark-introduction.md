@@ -51,11 +51,17 @@ Here is an example that extracts both the DNS query and the response address.
 `tshark -i wlan0 -f "src port 53" -n -T fields -e dns.qry.name -e dns.resp.addr`
 
 `68 campus-map.stanford.edu	171.64.144.142`
+
 `www.google.com	`
+
 `itunes.apple.com	104.74.40.29`
+
 `71 itunes.apple.com	`
+
 `campus-map.stanford.edu	`
+
 `admission.stanford.edu	171.67.215.200`
+
 `74 financialaid.stanford.edu	171.67.215.200`
 `admission.stanford.edu	`
 
