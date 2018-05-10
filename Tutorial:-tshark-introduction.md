@@ -63,14 +63,17 @@ Here is an example that extracts both the DNS query and the response address.
 `admission.stanford.edu	171.67.215.200`
 
 `74 financialaid.stanford.edu	171.67.215.200`
+
 `admission.stanford.edu	`
 
-Add time and source / destination IP addresses -e frame.time -e ip.src -e ip.dst to your output.
+Add time and source / destination IP addresses `-e frame.time -e ip.src -e ip.dst` to your output.
 
 `tshark -i wlan0 -f "src port 53" -n -T fields -e frame.time -e ip.src -e ip.dst -e dns.qry.name -e dns.resp.addr`
 
 `Apr 22, 2015 23:20:16.922103000 8.8.8.8 192.168.1.7 wprecon.com	198.74.56.127`
+
 `1 Apr 22, 2015 23:20:17.314244000 8.8.8.8 192.168.1.7 wprecon.com	`
+
 `2 Apr 22, 2015 23:20:18.090110000 8.8.8.8 192.168.1.7 code.jquery.com`
 
  One of the great advantages that tshark has over the wireshark GUI is stdout giving you many options to manipulate and clean the output.
