@@ -26,10 +26,12 @@ In the following example you can see that we extract data from any HTTP requests
 `tshark -i wlan0 -Y http.request -T fields -e http.host -e http.user_agent`
 
 `searchdns.netcraft.com	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:36.0) Gecko/20100101 Firefox/36.0`
+
 `searchdns.netcraft.com	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:36.0) Gecko/20100101 Firefox/36.0`
+
 `ads.netcraft.com	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:36.0) Gecko/20100101 Firefox/36.0`
 
-The default separator for the fields in the output above is TAB. We could also use the parameter -E seperator=, to change the delimeter to a comma.
+> The default separator for the fields in the output above is TAB. We could also use the parameter -E seperator=, to change the delimeter to a comma.
 
 **Parse User Agents and Frequency with Standard Shell Commands**
 
