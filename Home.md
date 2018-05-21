@@ -31,13 +31,6 @@ Crunkbong is a means to accomplishing several specific ends with no commitment: 
 For questions and a list of non-features, please see the "FAQ and quirks" page: https://github.com/souperdoupe/crunkbong/wiki/FAQ-and-quirks
 
 # See also...
+[crunkbong's further reading page](https://github.com/souperdoupe/crunkbong/wiki/Further-reading)
 
-Suckless.org's philosophy/manifest: https://suckless.org/philosophy/
-
-Devuan's official position on inits: https://www.devuan.org/os/init-freedom/
-
-The Rise of "Worse is Better" (essay): https://www.jwz.org/doc/worse-is-better.html
-
-Friends of crunkbong (other devuan derivatives): https://devuan.org/os/partners/devuan-distros
-
-On the Effectiveness of Address-Space Randomization (essay): https://benpfaff.org/papers/asrandom.pdf
+[friends of crunkbong (devuan derivatives)](https://devuan.org/os/partners/devuan-distros)
