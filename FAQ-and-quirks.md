@@ -25,3 +25,7 @@ Short answer: probably not.  Tor may be anonymous, but whoever controls the node
 
 https://www.schneier.com/blog/archives/2013/10/how_the_nsa_att.html
 
+## Why is there only an amd64 option?
+Short answer: KPTI.  The meltdown and spectre fiasco blindsided kernel developers (although the Linux kernel has received serious security criticism for a very long time).  KPTI mitigates meltdown flaws.  Unfortunately, the patch is only applied on x86_64.  
+
+Upon request, I can develop a 32-bit version.  Crunkbong, like a patch, can be applied to any devuan-based system, and it would be trivial to install its features to any minimal install or debootstrapped devuan build or any of its many derivatives.
