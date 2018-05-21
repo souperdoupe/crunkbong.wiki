@@ -1,5 +1,7 @@
 # C R U N K B O N G
 
+Self-educate.  Operate.  Evacuate.
+
 # About crunkbong
 
 Many Linux projects feature beautiful desktop backgrounds, polished user interfaces, and extensive, easy-to-use software.  Screenshots boast their feature-rich userspace, which rivals commercial operating systems' refined aesthetics.  They are attractive, well-known, and highly praised.
