@@ -1,3 +1,7 @@
+The following was originally posted by refracta developer fsmithred, and has been editorially modified.  I posted it here because crunkbong is built in a similar way, and also avoids dbus.  LXDE lacks the hard dbus dependencies that XFCE requires; thus, the packages in "Part 2" should give a user a more "complete" desktop than native crunkbong.  
+
+As this tutorial will produce a custom devuan spin, the crunkbong installer can be used postfacto to add crunkbong scripts and download/install crunkbong programs.  Likewise, use of crunkbong at all for these procedures is completely optional.
+
 ## Part 1: Base setup
 
 `debootstrap --arch amd64 ascii /mnt http://pkgmaster.devuan.org/merged`
@@ -85,3 +89,10 @@ Since there's no display manager and no libpam-elogind, I need to force X to run
 `echo "needs_root_rights=yes" /etc/X11/Xwrapper.config`
 
 Now I have a dbus-free system that I can use. I'm watching a video right now.
+
+### Part 3: Install crunkbong features (optional)
+`git clone https://github.com/souperdoupe/crunkbong`
+
+`cd crunkbong/utils`
+
+`sh install.sh`
