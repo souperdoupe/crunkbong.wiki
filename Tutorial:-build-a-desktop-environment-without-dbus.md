@@ -12,17 +12,24 @@ create root password and create a user.
 
 ### edit  /etc/apt/preferences.d/avoid-systemd to exclude dbus and libsystemd0.
 
-Package: systemd-sysv
-Pin: release o=Debian
-Pin-Priority: -1
+`Package: systemd-sysv`
 
-Package: *systemd*
-Pin: release n=ascii
-Pin-Priority: -1
+`Pin: release o=Debian`
 
-Package: dbus
-Pin: release n=ascii
-Pin-Priority: -1
+`Pin-Priority: -1`
+
+
+`Package: *systemd*`
+
+`Pin: release n=ascii`
+
+`Pin-Priority: -1`
+
+`Package: dbus`
+
+`Pin: release n=ascii`
+
+`Pin-Priority: -1`
 
 ### Install some packages
 
@@ -37,3 +44,44 @@ dialog live-boot-doc live-config-doc refractainstaller-base refractasnapshot-bas
 btrfs-tools btrfs-progs pciutils psmisc rename tcpd usbutils uuid-runtime dnsutils \
 eject telnet usbutils util-linux-locales vrms mutt sudo
 
+## Part 2: GUI Setup
+For ascii (optional)
+
+`echo 'Binary::apt::APT::KeepDownloaded-Packages "true";' > /etc/apt/apt.conf.d/01keep-debs`
+
+### For sanity (avoid *kit)
+
+`echo "user ALL= NOPASSWD: /usr/sbin/pm-suspend, /usr/sbin/pm-hibernate, /sbin/halt, /sbin/reboot" > /etc/sudoers.d/user_shutdown`
+
+That's pretty good, but I want a graphical environment. Removing this section from the preferences file will allow lsd0 to be installed.
+
+`Package: *systemd*`
+
+`Pin: release n=ascii`
+
+`Pin-Priority: -1`
+
+### Install more packages:
+apt-get install
+xorg openbox spacefm lxterminal lxpanel obconf lxappearance lxappearance-obconf lxrandr \
+linux-headers-4.9.0-6-amd64 build-essential xserver-xorg-legacy xserver-xephyr xterm aptitude \
+icewm xarchiver leafpad links2 xpdf mpv yad x11vnc xtightvncviewer grsync bleachbit meld asunder winff \
+mplayer ffmpeg volumeicon-alsa tilda geeqie dkms transmission-gtk gftp \
+xserver-xorg-video-intel xscreensaver xinput libnotify-bin hexchat \
+abiword hardinfo gdmap gimp geany firejail firefox-esr grub-of-your-choice
+
+### These will NOT install:
+audacious xfburn wicd connman libpam-elogind synaptic gdebi
+
+### Workarounds
+I replaced audacious with deadbeef from http://sourceforge.net/projects/deadbeef..._amd64.deb
+
+For network setup, there's setnet.sh or the command-line.  (Author's note: in crunkong, the wefe script will work for this aim.)
+
+For package management, there's the command-line.
+
+Since there's no display manager and no libpam-elogind, I need to force X to run as root:
+
+`echo "needs_root_rights=yes" /etc/X11/Xwrapper.config`
+
+Now I have a dbus-free system that I can use. I'm watching a video right now.
