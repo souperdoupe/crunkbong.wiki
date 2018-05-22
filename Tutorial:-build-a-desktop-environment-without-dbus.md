@@ -14,7 +14,7 @@ create root password and create a user.
 
 `echo "APT::Install-Recommends \"no\";" > /etc/apt/apt.conf.d/norecommends`
 
-### edit  /etc/apt/preferences.d/avoid-systemd to exclude dbus and libsystemd0.
+Edit  /etc/apt/preferences.d/avoid-systemd to exclude dbus and libsystemd0.
 
 `Package: systemd-sysv`
 
