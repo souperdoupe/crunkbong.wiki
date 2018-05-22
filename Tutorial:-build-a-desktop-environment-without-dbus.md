@@ -14,7 +14,7 @@ create root password and create a user.
 
 `echo "APT::Install-Recommends \"no\";" > /etc/apt/apt.conf.d/norecommends`
 
-Edit  /etc/apt/preferences.d/avoid-systemd to exclude dbus and libsystemd0.
+### Edit  /etc/apt/preferences.d/avoid-systemd to exclude dbus and libsystemd0.
 
 `Package: systemd-sysv`
 
@@ -90,7 +90,7 @@ Since there's no display manager and no libpam-elogind, I need to force X to run
 
 Now I have a dbus-free system that I can use. I'm watching a video right now.
 
-### Part 3: Install crunkbong features (optional)
+## Part 3: Install crunkbong features (optional)
 `git clone https://github.com/souperdoupe/crunkbong`
 
 `cd crunkbong/utils`
