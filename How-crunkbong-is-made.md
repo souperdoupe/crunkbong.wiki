@@ -56,3 +56,6 @@ I run refractasnapshot to make a bootable, live ISO.  I modify the configuration
 Finally, I use dd to create a live usb drive:
 
 `dd if=/wherever/crunkbong/home/snapshots/[newestsnapshot].iso of=/dev/nameofyourdevice`
+
+# Further reading
+[Tutorial: build a desktop environment without dbus](https://github.com/souperdoupe/crunkbong/wiki/Tutorial:-build-a-desktop-environment-without-dbus)
