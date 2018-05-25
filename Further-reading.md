@@ -5,7 +5,7 @@ Devuan's official position on inits: https://www.devuan.org/os/init-freedom/
 
 The Rise of "Worse is Better" (essay): https://www.jwz.org/doc/worse-is-better.html
 
-Friends of crunkbong (other devuan derivatives): https://devuan.org/os/partners/devuan-distros
+
 
 On the Effectiveness of Address-Space Randomization (essay): https://benpfaff.org/papers/asrandom.pdf
 
@@ -21,3 +21,6 @@ Algorithmic Sovereignty (essay): https://pearl.plymouth.ac.uk/bitstream/handle/1
 [Sabotage (obsolete)](https://github.com/chneukirchen/sabotage)
 
 [CrunchBang (obsolete)](https://en.wikipedia.org/wiki/CrunchBang_Linux)
+
+### Other
+Friends of crunkbong (other devuan derivatives): https://devuan.org/os/partners/devuan-distros
