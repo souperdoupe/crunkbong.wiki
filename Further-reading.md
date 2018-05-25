@@ -11,6 +11,8 @@ On the Effectiveness of Address-Space Randomization (essay): https://benpfaff.or
 
 Meltdown and Spectre Attacks Against Microprocessors (essay): https://www.schneier.com/blog/archives/2018/01/spectre_and_mel_1.html
 
+Algorithmic Sovereignty (essay): https://pearl.plymouth.ac.uk/bitstream/handle/10026.1/11101/2018roio10273436phd.pdf?sequence=1&isAllowed=y
+
 ### Similar projects
 [sta.li](https://dl.suckless.org/htmlout/sta.li/)
 
